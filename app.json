@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Pay Calculator RN",
+    "slug": "pay-calculator-rn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android"
+    ],
+    "sdkVersion": "54.0.0"
+  }
+}
